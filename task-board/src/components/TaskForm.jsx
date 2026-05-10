@@ -14,7 +14,7 @@ function TaskForm({ onAdd }) {
   };
 
   return (
-    <form onSubmit={handleSubmit}>
+    <form onSubmit={handleSubmit} className="task-form">
       <input 
         value={title} 
         onChange={(e) => setTitle(e.target.value)} 

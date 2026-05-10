@@ -1,0 +1,77 @@
+:root {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #f4f7f6;
+}
+
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 { text-align: center; color: #333; }
+
+/* Form & Input */
+.task-form, .filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+input { flex: 1; }
+
+button {
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover { background-color: #0056b3; }
+
+/* List */
+ul { list-style: none; padding: 0; }
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  transition: 0.2s;
+}
+
+.task-item:hover { background: #f9f9f9; }
+
+/* Badge cho Status */
+.badge {
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.todo { background: #e2e3e5; color: #383d41; }
+.in-progress { background: #fff3cd; color: #856404; }
+.done { background: #d4edda; color: #155724; }
+
+.btn-delete {
+  background-color: #ff4d4d;
+  font-size: 12px;
+}
+.btn-delete:hover { background-color: #cc0000; }
